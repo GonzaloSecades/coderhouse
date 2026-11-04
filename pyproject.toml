@@ -1,0 +1,7 @@
+[tool.ruff]
+line-length = 88
+src = ["entrega_1"]
+
+[tool.ruff.format]
+indent-style = "space"
+quote-style = "double"
