@@ -1,6 +1,6 @@
 [tool.ruff]
 line-length = 88
-src = ["entrega_1", "entrega_2"]
+src = ["entrega_1", "entrega_2", "entrega_3"]
 
 [tool.ruff.format]
 indent-style = "space"
